@@ -1,12 +1,15 @@
 <h1 align="center">Hi there, I'm Anubhav 👋</h1>
 
 <p align="center">
-  <strong>Data Scientist | Machine Learning Engineer | Full-Stack Developer</strong>
+  <strong>Data Analyst | Machine Learning Engineer | Business Analyst </strong>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/anubhav-agrawal-538381254/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://x.com/anubhav02897491" target="_blank">
+    <img src="https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white" alt="X" />
   </a>
 </p>
 
@@ -14,13 +17,13 @@
 - 🔭 I’m currently working on building advanced **Machine Learning models, Data Pipelines, and Full-Stack applications**.
 - 💡 My expertise lies in Python, Data Science, SQL, and developing insightful models like Customer Lifetime Value predictions and Real Estate Analytics.
 - 🌱 I’m constantly learning and implementing modern Data Engineering and ML techniques.
-- 📫 How to reach me: You can connect with me on [LinkedIn](https://www.linkedin.com/in/anubhav-agrawal-538381254/).
+- 📫 How to reach me: You can connect with me on [LinkedIn](https://www.linkedin.com/in/anubhav-agrawal-538381254/) or [X](https://x.com/anubhav02897491).
 
 ## 💻 Tech Stack
 **Languages:** Python, SQL (Intermediate), JavaScript  
 **Machine Learning:** Scikit-Learn, XGBoost, Pandas, NumPy  
 **Web & Frameworks:** Streamlit, Node.js  
-**AI & LLM Frameworks:** OpenAI API, Hugging Face, LangChain, Ollama, RAG  
+**AI & LLM Frameworks:** OpenAI API, Hugging Face, LangChain, Ollama
 **Tools & Integration:** Excel, AI Integration (Groq AI)  
 **Databases:** MongoDB  
 **Data Pipelines:** ETL, Database Validation, Predictive Modeling
@@ -41,7 +44,6 @@
   <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/Ollama-FFFFFF?style=for-the-badge&logo=ollama&logoColor=black" alt="Ollama" />
-  <img src="https://img.shields.io/badge/RAG-4CAF50?style=for-the-badge" alt="RAG" />
   <img src="https://img.shields.io/badge/Groq_AI-F55036?style=for-the-badge" alt="Groq AI" />
   <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel" />
