@@ -14,9 +14,9 @@
 </p>
 
 ## 🚀 About Me
-- 🔭 I’m currently working on building advanced **Machine Learning models, Data Pipelines & BI Dashboards**.
+- 🔭 I’m currently working on building advanced **Machine Learning models, Data Analytics & BI Dashboards**.
 - 💡 My expertise lies in Python, Data Science, SQL, and developing insightful models like Customer Lifetime Value predictions and Real Estate Analytics.
-- 🌱 I’m constantly learning and implementing modern Data Engineering and ML techniques.
+- 🌱 I’m constantly learning and implementing modern Data Analytics and ML techniques.
 - 📫 How to reach me: You can connect with me on [LinkedIn](https://www.linkedin.com/in/anubhav-agrawal-538381254/) or [X](https://x.com/anubhav02897491).
 
 ## 💻 Tech Stack
@@ -64,9 +64,3 @@ An end-to-end interactive Real Estate web application built with **Streamlit**.
 
 ### 🛠️ Decision Forge
 A comprehensive application featuring decoupled backend and frontend architectures, seamlessly integrated with Machine Learning processing capabilities.
-
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anubhav024&show_icons=true&theme=radium" alt="Anubhav's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anubhav024&layout=compact&theme=radium" alt="Top Languages" />
-</p>
