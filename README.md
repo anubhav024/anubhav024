@@ -14,7 +14,7 @@
 </p>
 
 ## 🚀 About Me
-- 🔭 I’m currently working on building advanced **Machine Learning models, Data Pipelines, and Full-Stack applications**.
+- 🔭 I’m currently working on building advanced **Machine Learning models, Data Pipelines & BI Dashboards**.
 - 💡 My expertise lies in Python, Data Science, SQL, and developing insightful models like Customer Lifetime Value predictions and Real Estate Analytics.
 - 🌱 I’m constantly learning and implementing modern Data Engineering and ML techniques.
 - 📫 How to reach me: You can connect with me on [LinkedIn](https://www.linkedin.com/in/anubhav-agrawal-538381254/) or [X](https://x.com/anubhav02897491).
