@@ -1,10 +1,12 @@
 # Hi, I'm Anubhav Agrawal 👋
 
 <div align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=500&lines=Data+Analytics;Machine+Learning;Business+Intelligence" alt="Typing SVG" /></a>
+</div>
 
-### Data Analytics | Machine Learning | Business Intelligence
+<div align="center">
 
-B.Tech CSE Student @ DIT University
+B.Tech CSE Graduate from DIT University
 
 Ex-Secretary, ACM Student Chapter
 
@@ -16,7 +18,7 @@ Python • SQL • Power BI • Machine Learning • Data Visualization
 
 ## About Me
 
-I'm a Computer Science student passionate about solving business problems using data.
+I'm a Computer Science graduate passionate about solving business problems using data.
 
 My primary focus areas are:
 
@@ -30,6 +32,15 @@ Currently learning and building in:
 - Agentic AI
 - LangChain
 - RAG
+---
+
+## GitHub Analytics
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=anubhav024&show_icons=true&theme=radical" alt="Anubhav's GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anubhav024&layout=compact&theme=radical" alt="Top Languages" width="48%" />
+</div>
+
 ---
 
 ## What I'm Looking For
@@ -205,7 +216,7 @@ Data-driven decision support application.
 # Connect With Me
 
 LinkedIn: https://www.linkedin.com/in/anubhav024/
-Email: [EMAIL_ADDRESS]
+Email: [anubhav.agrawal018@gmail.com]
 GitHub: https://github.com/anubhav024
 
 ---
