@@ -47,12 +47,21 @@ As a Computer Science graduate from DIT University (and Ex-Secretary of the ACM 
 
 ## 🚀 My Featured Projects
 
-| Project                                       | Description                                                                                                                              | Links                                                                                                  |
-| --------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
-| **Customer Churn & LTV Prediction** | An end-to-end analytics pipeline that predicts customer churn and estimates customer lifetime value. Achieved **ROC-AUC: 0.9840** on a 5,630-row dataset. | [Repository](https://github.com/anubhav024/customer-churn-project) |
-| **E-Commerce Data Analytics Dashboard** | A Power BI dashboard developed for business performance monitoring, featuring revenue analysis, customer insights, and KPI tracking. |[Repository](https://github.com/anubhav024/E-commerce-Sales-Power-BI-Dash-Board) |
-| **Real Estate Analytics Platform** | An interactive Streamlit analytics platform for exploratory data analysis, price trend insights, and predictive property modeling. | [Repository](https://github.com/anubhav024/real-estate-app) |
-| **Decision Forge** | A data-driven decision support application featuring decoupled frontend/backend architecture and an integrated ML analytics pipeline. | [Repository](https://github.com/anubhav024/Decision_Forge) |
+**Customer Churn & LTV Prediction Pipeline**
+([https://github.com/anubhav024/Customer-Churn-LTV-Prediction](https://github.com/anubhav024/Customer-Churn-LTV-Prediction))
+- An automated Python/SQL pipeline that predicts e-commerce customer churn using an XGBoost classifier and forecasts Customer Lifetime Value.
+
+**Predictive Box Office Analytics**
+([https://github.com/anubhav024/Predictive-Box-Office-Analytics](https://github.com/anubhav024/Predictive-Box-Office-Analytics))
+- An end-to-end Machine Learning pipeline utilizing Scikit-Learn to forecast a movie's gross revenue based on its cast composition and genre.
+
+**Decision Forge | AI-Powered System Telemetry & Diagnostics Pipeline**
+([https://github.com/anubhav024/Decision_Forge](https://github.com/anubhav024/Decision_Forge))
+- An asynchronous Node.js telemetry pipeline with a standalone Random Forest model for client-side system crash risk classification and LLM-generated optimization instructions.
+
+**Superstore Sales Performance Dashboard**
+([https://github.com/anubhav024/Superstore-Sales-Performance-Dashboard](https://github.com/anubhav024/Superstore-Sales-Performance-Dashboard))
+- A dashboard developed for business performance monitoring, featuring revenue analysis, customer insights, and KPI tracking.
 
 ---
 
@@ -62,6 +71,7 @@ As a Computer Science graduate from DIT University (and Ex-Secretary of the ACM 
   <a href="https://www.linkedin.com/in/anubhav024/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/anubhav024"><img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="mailto:anubhav.agrawal018@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+  <a href="https://x.com/anubhav02897491"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
 </p>
 
 ---
